@@ -1,1 +1,1 @@
-Welcome to the cfait wiki!
+See also: https://codeberg.org/trougnouf/cfait/wiki
