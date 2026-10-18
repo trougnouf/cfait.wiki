@@ -1,1 +1,1 @@
-See also: https://codeberg.org/trougnouf/cfait/wiki
+See also: the built-in help, https://github.com/trougnouf/cfait/blob/master/SPECS.md , and/or https://git.disroot.org/trougnouf/cfait/wiki
